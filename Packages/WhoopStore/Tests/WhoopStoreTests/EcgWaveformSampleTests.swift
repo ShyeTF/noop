@@ -3,7 +3,7 @@ import GRDB
 import WhoopProtocol
 @testable import WhoopStore
 
-/// v48 migration: durable storage for the flash-banked MG ECG record (#2847).
+/// v49 migration (v48 upstream): durable storage for the flash-banked MG ECG record (#2847).
 ///
 /// #2839 landed the decoder for this record and it had nowhere to go: layout 16 stayed out of
 /// `mappedWhoop5HistoricalVersions`, so every record went down the unmapped route into
