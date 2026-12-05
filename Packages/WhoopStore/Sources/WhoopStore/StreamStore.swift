@@ -63,7 +63,7 @@ extension WhoopStore {
         return out
     }
 
-    /// Rolling retention for the v48 ECG table (twin of Kotlin `ECG_WAVEFORM_RETENTION_ROWS`), #2847.
+    /// Rolling retention for the v49 ECG table (v48 upstream) (twin of Kotlin `ECG_WAVEFORM_RETENTION_ROWS`), #2847.
     ///
     /// 36,000 = 60 x 600: SIXTY READINGS AT THE STRAP'S OWN TEN-MINUTE SESSION LIMIT, which is the unit
     /// this data actually arrives in. @meta1971's month on one MG is the measurement behind the figure:
